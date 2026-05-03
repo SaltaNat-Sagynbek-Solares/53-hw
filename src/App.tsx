@@ -38,7 +38,7 @@ const App = () => {
     return (
         <>
             <TaskForm onAdd={handleChanges}/>
-            <ul>
+            <ul className="task-list">
                 {tasks.map((task) => (
                     <TaskItem key={task.id} task={task} onDelete={handleDelete}/>
                 ))}

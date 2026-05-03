@@ -19,12 +19,13 @@ const TaskForm = ({ onAdd }: Props) => {
 
     return (
         <form className='formEl' onClick={handleSubmit}>
-            <input value={userValue}
+            <h1 className="title">Add a new task</h1>
+            <input className="inputEl" value={userValue}
               placeholder='Add new task'
               onChange={(e)=>
                   setValue(e.target.value)}
             />
-            <button type="submit">Add</button>
+            <button className="addBtn" type="submit">Add</button>
         </form>
     );
 };

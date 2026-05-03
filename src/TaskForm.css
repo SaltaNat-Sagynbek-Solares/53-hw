@@ -1,0 +1,36 @@
+.formEl {
+    gap: 8px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow:0 2px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 15px;
+}
+
+.inputEl {
+    font-size: 15px;
+    padding: 8px 14px;
+    border: 1.5px solid #8fd88f;
+    border-radius: 8px;
+    outline: none;
+    transition: border 0.2s;
+}
+
+.inputEl:focus {
+    border-color: #294c03;
+}
+
+.addBtn {
+    margin-left: 10px ;
+    padding: 10px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    color: white;
+    cursor: pointer;
+    background: #8fd88f;
+    transition: background 0.2s;
+}
+
+.addBtn:hover {
+    background: #70bc70;
+}

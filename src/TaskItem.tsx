@@ -11,7 +11,7 @@ interface Task {
  const TaskItem = ({task, onDelete}: TaskItemProps) => {
 
      return (
-         <li>
+         <li className="task-item">
              <span>{task.text}</span>
              <button onClick={() => onDelete(task.id)}>Delete</button>
          </li>
