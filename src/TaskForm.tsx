@@ -7,19 +7,19 @@ interface Props {
 
 const TaskForm = ({ onAdd }: Props) => {
 
-    const[value, setValue] = useState<string>("");
+    const[userValue, setValue] = useState<string>("");
 
     const handleSubmit = (e: React.FormEvent) =>{
         e.preventDefault()
 
-        if(!value.trim()) return;
-        onAdd(value);
+        if(!userValue.trim()) return;
+        onAdd(userValue);
         setValue("");
     }
 
     return (
         <form className='formEl' onClick={handleSubmit}>
-            <input value={value}
+            <input value={userValue}
               placeholder='Add new task'
               onChange={(e)=>
                   setValue(e.target.value)}
